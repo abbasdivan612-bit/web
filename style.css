@@ -1,0 +1,229 @@
+:root {
+  --primary: #2563eb;
+  --dark: #0f172a;
+  --light: #f8fafc;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: var(--light);
+  color: var(--dark);
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 10%;
+  gap: 40px;
+}
+
+.hero img {
+  width: 100%;
+  max-width: 400px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+}
+
+.hero p {
+  margin: 15px 0;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--primary);
+  color: white;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: transform 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+/* FEATURES */
+.features {
+  padding: 60px 10%;
+  text-align: center;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.highlight {
+  border: 2px solid var(--primary);
+}
+
+/* ZIGZAG */
+.zigzag {
+  padding: 60px 10%;
+}
+
+.zigzag-item {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+.zigzag-item.reverse {
+  flex-direction: row-reverse;
+}
+
+/* PRICING */
+.pricing {
+  padding: 60px 10%;
+  text-align: center;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.price-card {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.price-card:hover {
+  transform: scale(1.05);
+}
+
+.price {
+  font-size: 2rem;
+  color: var(--primary);
+}
+
+.popular {
+  border: 2px solid var(--primary);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: var(--dark);
+  color: white;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* HERO IMAGE */
+.hero-image img {
+  max-width: 420px;
+  border-radius: 16px;
+  object-fit: cover;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  transition: transform 0.4s ease;
+}
+
+.hero-image img:hover {
+  transform: scale(1.05);
+}
+
+/* FEATURE CARD IMAGES */
+.card img {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 15px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.card:hover img {
+  transform: scale(1.15);
+}
+
+/* ZIG-ZAG SECTION IMAGES */
+.zigzag img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 14px;
+  object-fit: cover;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+  transition: transform 0.4s ease;
+}
+
+.zigzag img:hover {
+  transform: translateY(-6px) scale(1.03);
+}
+
+/* PRICING SECTION ICON / VISUAL CONSISTENCY */
+.price-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.price-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, transparent, rgba(37,99,235,0.08), transparent);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.price-card:hover::before {
+  opacity: 1;
+}
+
+/* MOBILE IMAGE OPTIMIZATION */
+@media (max-width: 768px) {
+  .hero-image img {
+    max-width: 100%;
+  }
+
+  .zigzag img {
+    max-width: 100%;
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .zigzag-item,
+  .zigzag-item.reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+}
